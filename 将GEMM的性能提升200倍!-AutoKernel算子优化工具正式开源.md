@@ -76,7 +76,7 @@ M N K = 640 640 640     err 0.00        [rep 50] autokernel | blas      240.8523
 3.	    .reorder(xi, yi, k, xo, yo);  
 ```
    
-执行结果如下：   
+执行结果     
 ```
 root@bd3faab0f079:/AutoKernel/doc/tutorials/data# ./06_build.sh 2
 step =  2
